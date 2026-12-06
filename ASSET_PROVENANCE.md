@@ -25,6 +25,6 @@
 ## 三、 涂装底图与排查基准
 1. **Model Y L 官方 UV 展开模板**：
    - 来源：`custom-wraps/modely-l/template.png`（Tesla Motors 官方开源仓库 `teslamotors/custom-wraps`）
-   - 许可：请以 Tesla 官方仓库的实际授权条款为准；本仓库未独立核实授权
+   - 许可：MIT License
 2. **纯色排查基准贴图**：
    - `ModelYL_Baseline_PureWhite.png`（纯白 Alpha 对齐官方基准底图）

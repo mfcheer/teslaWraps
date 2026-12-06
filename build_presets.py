@@ -219,10 +219,10 @@ heroes = []
 if os.path.exists('presets.js'):
     with open('presets.js', 'r', encoding='utf-8') as f:
         t = f.read()
-        marker = 'window.TESLA_PRESETS = '
-        start = t.find(marker)
-        if start >= 0:
-            existing_data, _ = json.JSONDecoder().raw_decode(t[start + len(marker):].lstrip())
+        s = t.find('{')
+        e = t.rfind('}')
+        if s >= 0 and e >= 0:
+            existing_data = json.loads(t[s:e+1])
             heroes = existing_data.get('heroes', [])
 
 models_dict = {}
