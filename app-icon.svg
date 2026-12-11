@@ -1,7 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
   <title id="title">Tesla Wrap Studio</title>
-  <desc id="desc">深色底上的红色 T 形应用图标</desc>
-  <rect width="64" height="64" rx="15" fill="#111820"/>
-  <path d="M12 18.8c11.8-5.9 28.2-5.9 40 0-2.2 2.2-5 3.8-8 4.5-7.5-2.5-16.5-2.5-24 0-3-.7-5.8-2.3-8-4.5Z" fill="#e83d47"/>
-  <path d="M25.3 26.4c4.1-1.8 9.3-1.8 13.4 0-2.8 2.5-4.3 5.4-4.7 9.2L32 49l-2-13.4c-.4-3.8-1.9-6.7-4.7-9.2Z" fill="#e83d47"/>
+  <desc id="desc">深色展厅底色上的特斯拉官方红色 T 形标识</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="18%" r="84%">
+      <stop offset="0%" stop-color="#283342"/>
+      <stop offset="56%" stop-color="#141a22"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#e82127" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e82127" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="teslaRed" x1="0.15" y1="0" x2="0.65" y2="1">
+      <stop offset="0%" stop-color="#ff545a"/>
+      <stop offset="45%" stop-color="#e82127"/>
+      <stop offset="100%" stop-color="#bd1319"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <circle cx="32" cy="28" r="24" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+  <path transform="translate(11.36, 12.2) scale(1.72)" d="M12 5.362l2.475-3.026s4.245.09 8.471 2.054c-1.082 1.636-3.231 2.438-3.231 2.438-.146-1.439-1.154-1.79-4.354-1.79L12 24 8.619 5.034c-3.18 0-4.188.354-4.335 1.792 0 0-2.146-.795-3.229-2.43C5.28 2.431 9.525 2.34 9.525 2.34L12 5.362l-.004.002H12v-.002zm0-3.899c3.415-.03 7.326.528 11.328 2.28.535-.968.672-1.395.672-1.395C19.625.612 15.528.015 12 0 8.472.015 4.375.61 0 2.349c0 0 .195.525.672 1.396C4.674 1.989 8.585 1.435 12 1.46v.003z" fill="url(#teslaRed)"/>
 </svg>
